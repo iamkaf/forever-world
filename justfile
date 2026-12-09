@@ -42,14 +42,14 @@ stage: install-locked
     "{{ swatch_bin }}" stage all
 
 run-client: stage
-    modstage --config tests/teakit/modstage.toml run client forever-world-client --timeout 180s
+    modstage --config test/teakit/modstage.toml run client forever-world-client --timeout 180s
 
 run-server: stage
-    modstage --config tests/teakit/modstage.toml run server forever-world-server --timeout 180s
+    modstage --config test/teakit/modstage.toml run server forever-world-server --timeout 180s
 
 run-pair: stage
     mkdir -p build/teakit
-    ./teakitw pair --no-sync-sdk --config tests/teakit/teakit.toml --node 26.3-fabric --modstage-config tests/teakit/modstage.toml --modstage-instance forever-world-pair --test-file tests/teakit/startup.test.ts --timeout 360 --report build/teakit/startup.json
+    ./teakitw pair --no-sync-sdk --config test/teakit/teakit.toml --node 26.3-fabric --modstage-config test/teakit/modstage.toml --modstage-instance forever-world-pair --test-file test/teakit/startup.test.ts --timeout 360 --report build/teakit/startup.json
 
 play: stage
     scripts/play

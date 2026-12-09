@@ -1,8 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-./teakitw install-sdk --target-dir build/teakit/sdk
-./teakitw typecheck \
-  --no-sync-sdk \
-  --tsconfig tests/teakit/tsconfig.json \
-  --timeout 120
+./teakitw typecheck

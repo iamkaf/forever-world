@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-config=tests/teakit/modstage.toml
+config=test/teakit/modstage.toml
 instance=forever-world-pair
 run_timeout=7200s
 startup_timeout=180
