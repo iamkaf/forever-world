@@ -7,9 +7,9 @@ kaf = "https://maven.kaf.sh"
 
 [[instance]]
 name = "forever-world-server"
-minecraft = "26.3"
+minecraft = "26.4.1"
 loader = "fabric"
-loader_version = "0.19.5"
+loader_version = "0.20.1"
 sides = ["server"]
 server_properties = { online-mode = "false", enforce-secure-profile = "false", white-list = "false" }
 
@@ -20,9 +20,9 @@ replace = true
 
 [[instance]]
 name = "forever-world-client"
-minecraft = "26.3"
+minecraft = "26.4.1"
 loader = "fabric"
-loader_version = "0.19.5"
+loader_version = "0.20.1"
 sides = ["client"]
 
 [[instance.fixture]]
@@ -32,12 +32,12 @@ replace = true
 
 [[instance]]
 name = "forever-world-pair"
-minecraft = "26.3"
+minecraft = "26.4.1"
 loader = "fabric"
-loader_version = "0.19.5"
+loader_version = "0.20.1"
 sides = ["client", "server"]
 server_properties = { online-mode = "false", enforce-secure-profile = "false", white-list = "false" }
-mods = ["maven:com.iamkaf.teakit:teakit-fabric:0.23.0+26.3", "maven:com.iamkaf.teakit:teakit-playerdriver-fabric:0.23.0+26.3"]
+mods = ["maven:com.iamkaf.teakit:teakit-fabric:0.23.1+26.4.1", "maven:com.iamkaf.teakit:teakit-playerdriver-fabric:0.23.1+26.4.1"]
 
 [[instance.fixture]]
 from = "../../build/stage/client"

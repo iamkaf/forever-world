@@ -22,11 +22,11 @@ Sodium, Iris, Lithium, the sound mods, the shader folder, C2ME, JEI, all of that
 
 ![Two players sitting on a garden bench by a campfire.](images/together.webp)
 
-Forever World 1.3.0 is for Minecraft 26.3 with Fabric Loader 0.19.5. Use Java 25 in the launcher.
+Forever World 1.4.0 is for Minecraft 26.4.1 with Fabric Loader 0.20.1. Use Java 25 in the launcher.
 
 ## Play
 
-Forever World 1.3.0 is available from GitHub Releases, [CurseForge](https://www.curseforge.com/minecraft/modpacks/forever-world), and the [Maven repository](https://maven.kaf.sh/com/iamkaf/modpacks/forever-world/1.3.0/forever-world-1.3.0-client.mrpack). Import the client `.mrpack` in Prism or whatever else eats Modrinth packs. Complementary Unbound is already in the instance. The CurseForge edition omits Sounds because its Minecraft 26.3 dependency chain is not available there.
+Forever World 1.4.0 is available from GitHub Releases, [CurseForge](https://www.curseforge.com/minecraft/modpacks/forever-world), and the [Maven repository](https://maven.kaf.sh/com/iamkaf/modpacks/forever-world/1.4.0/forever-world-1.4.0-client.mrpack). Import the client `.mrpack` in Prism or whatever else eats Modrinth packs. Complementary Unbound is already in the instance. The CurseForge edition omits Borderless Fullscreen and Sounds because they have no Minecraft 26.4.1 files there.
 
 ## Host
 
@@ -36,7 +36,7 @@ From an empty server directory:
 
 ```bash
 curl -fsSL https://kaf.sh/pastel/install.sh | sh
-./pastel install com.iamkaf.modpacks:forever-world:1.3.0 -repo https://maven.kaf.sh
+./pastel install com.iamkaf.modpacks:forever-world:1.4.0 -repo https://maven.kaf.sh
 ./pastel run
 ```
 
@@ -44,14 +44,16 @@ Pastel leaves client-only files off the dedicated server. Running the server mea
 
 ## Building it
 
-This repo is the source for `com.iamkaf.modpacks:forever-world`. [Swatch](https://github.com/iamkaf/swatch) reads `pack.toml` and prepares the pack. The lockfile records the exact files that were installed, including their hashes and download URLs.
+This repo is the source for `com.iamkaf.modpacks:forever-world`. [Swatch](https://github.com/iamkaf/palette) reads `pack.toml` and prepares the pack. The lockfile records the exact files that were installed, including their hashes and download URLs.
 
 Most entries are one line:
 
 ```toml
 [client_mods]
-sodium = "mc26.3-0.9.2-fabric"
+sodium = "mc26.4-0.9.4-fabric"
 ```
+
+When a project tagged a file only for a neighbouring Minecraft version, the entry names it: `yacl = { version = "3.9.12+26.4-fabric", minecraft = "26.4" }`.
 
 `[mods]` loads on both sides. `[client_mods]` stays off the server. `[server_mods]` stays off the client. `[shaders]` contains client shader packs.
 
@@ -81,7 +83,7 @@ CurseForge files are resolved with Packwiz and pinned in `pack.lock.toml`. Conte
 
 `just publish-dry` prepares a publication preview without uploading. Swatch checks the manifest, lockfile, authored files, configured destinations, and prepared artifact hashes.
 
-Run the Release workflow from `main` with the matching `v1.3.0` tag. It stages the pack and reruns the TeaKit client and dedicated server pair under Xvfb before it prepares any release bytes. It then signs `release.json` through Sigstore, creates GitHub provenance attestations, and verifies both kinds of proof. The `publish` input controls whether that verified release goes to GitHub Releases, Modrinth, CurseForge, and Maven. Pull requests and ordinary pushes never publish.
+Run the Release workflow from `main` with the matching `1.4.0` tag. It stages the pack and reruns the TeaKit client and dedicated server pair under Xvfb before it prepares any release bytes. It then signs `release.json` through Sigstore, creates GitHub provenance attestations, and verifies both kinds of proof. The `publish` input controls whether that verified release goes to GitHub Releases, Modrinth, CurseForge, and Maven. Pull requests and ordinary pushes never publish.
 
 The `pack-release` environment needs these secrets before publication:
 
@@ -93,7 +95,7 @@ The workflow uses its GitHub token for GitHub Releases. Swatch prepares once, ve
 
 CurseForge's author API cannot verify an existing upload before creating one. After an ambiguous network failure, inspect the project before retrying.
 
-TeaKit is only for the pair check. It never goes in the pack, and it does not change Fabric Loader 0.19.5.
+TeaKit is only for the pair check. It never goes in the pack, and it does not change Fabric Loader 0.20.1.
 
 ## License
 

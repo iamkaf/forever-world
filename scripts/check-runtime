@@ -23,7 +23,7 @@ trap dump_runtime_logs EXIT
 SDL_VIDEO_FORCE_EGL=1 xvfb-run -a ./teakitw pair \
   --no-sync-sdk \
   --config test/teakit/teakit.toml \
-  --node 26.3-fabric \
+  --node 26.4.1-fabric \
   --modstage-config test/teakit/modstage.toml \
   --modstage-instance forever-world-pair \
   --test-file test/teakit/startup.test.ts \

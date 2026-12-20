@@ -1,6 +1,6 @@
 modId = "forever-world"
 projectKey = "forever-world"
 
-[nodes."26.3-fabric"]
+[nodes."26.4.1-fabric"]
 loader = "fabric"
-minecraft = "26.3"
+minecraft = "26.4.1"

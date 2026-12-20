@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.4.0
+
+### Changed
+
+- Ported to Minecraft 26.4.1.
+- Updated Complementary Unbound to r5.10.1.
+- Added MezzConfig, which Just Enough Items now needs.
+- The CurseForge edition omits Borderless Fullscreen and Sounds because they do not have Minecraft 26.4.1 files there.
+
+### Removed
+
+- Removed CleanCut because it has no Minecraft 26.4.1 version.
+
 ## 1.3.0
 
 ### Changed

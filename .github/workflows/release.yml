@@ -50,7 +50,7 @@ jobs:
           version="$(sed -n 's/^version = "\([^"]*\)"/\1/p' pack.toml | head -n 1)"
           test "$TAG" = "$version"
           test "$(git rev-parse "refs/tags/$TAG^{commit}")" = "$GITHUB_SHA"
-          test "$(swatch --version)" = "swatch 0.4.0"
+          test "$(swatch --version)" = "swatch 0.6.0"
           swatch install
           scripts/check
           test -z "$(git status --porcelain=v1 --untracked-files=all)"
