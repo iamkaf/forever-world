@@ -3,20 +3,20 @@ version = 1
 [pack]
 name = "FOREVER WORLD"
 slug = "forever-world"
-version = "1.3.0"
+version = "1.4.0"
 group = "com.iamkaf.modpacks"
-minecraft = "26.3"
+minecraft = "26.4.1"
 loader = "fabric"
-loader_version = "0.19.5"
+loader_version = "0.20.1"
 
 [[file]]
 id = "amber"
-requested_version = "11.4.0+26.3"
-path = "mods/amber-fabric-11.4.0+26.3.jar"
-file_size = 397951
-sha1 = "59085c9e354c95a1b2cfd53a482aa80b7891db93"
-sha512 = "687b14101ea475fad880c9c878add4aa24edaddf9eb3555148e8b1748ccf36ddc5b262355f224840e68d12501c171b27f87b720fcc3633e5817312626a5e40bf"
-downloads = ["https://cdn.modrinth.com/data/vjGZJDu5/versions/yc9jt1MD/amber-fabric-11.4.0%2B26.3.jar"]
+requested_version = "11.10.0+26.4.1"
+path = "mods/amber-fabric-11.10.0+26.4.1.jar"
+file_size = 422310
+sha1 = "9afe8ecec32904c927a151bdc8c3f60100671a68"
+sha512 = "b82d588e7aa53290477bd4094de0e3981150b147cce66fd6a75dca8dad863d5f55f460480641533c37b4a6e37bf71f8b151407905fabc4d38fbe6c3ccbfb5105"
+downloads = ["https://cdn.modrinth.com/data/vjGZJDu5/versions/2nNmT81Q/amber-fabric-11.10.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -24,12 +24,12 @@ server = "required"
 
 [[file]]
 id = "appleskin"
-requested_version = "3.0.10+mc26.3"
-path = "mods/appleskin-fabric-mc26.3-3.0.10.jar"
-file_size = 180194
-sha1 = "3d19e40c5f97186857db98e622c01c2cd0030497"
-sha512 = "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c"
-downloads = ["https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar"]
+requested_version = "3.0.10+mc26.4"
+path = "mods/appleskin-fabric-mc26.4-3.0.10.jar"
+file_size = 180431
+sha1 = "0f3e7702a2300d5e1a62b1d7af318fe6f3c32a06"
+sha512 = "385a0142faf58f37a8c821ce3166a524ec21e6b86fc59cda02a142cab9b7f54206dddc59082f9524329727d56f5374f7b2c96eedd14099e642b525a53cec8212"
+downloads = ["https://cdn.modrinth.com/data/EsAfCjCV/versions/isur8gjV/appleskin-fabric-mc26.4-3.0.10.jar"]
 
 [file.env]
 client = "required"
@@ -37,12 +37,12 @@ server = "required"
 
 [[file]]
 id = "bonded"
-requested_version = "5.0.0+26.3"
-path = "mods/bonded-fabric-5.0.0+26.3.jar"
-file_size = 578324
-sha1 = "a34a6aff55855e2d15869ac645234459f8ce65d7"
-sha512 = "c4318aedd168c468985f8472b9846c78aea31c669bf980ccb1c087a5d36ed5001372304f41f7c09744d0863caf4eb0f6e2e338719b6007629a5be765942f4a69"
-downloads = ["https://cdn.modrinth.com/data/rTXmXcev/versions/nXdhKubj/bonded-fabric-5.0.0%2B26.3.jar"]
+requested_version = "5.6.0+26.4.1"
+path = "mods/bonded-fabric-5.6.0+26.4.1.jar"
+file_size = 600785
+sha1 = "c21bfc479c4fb7b4433dce0b273d490c07114015"
+sha512 = "17691bd7abf4e23a85fe7e5b80e722c6d2fc342f1f5cf400abe5a752513633e64a28f51a44e0ee4a23bd0e5d4209aef2492145d07f234e4dc9ba51f2b002d111"
+downloads = ["https://cdn.modrinth.com/data/rTXmXcev/versions/a0BqaZDg/bonded-fabric-5.6.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -50,12 +50,12 @@ server = "required"
 
 [[file]]
 id = "c2me-fabric"
-requested_version = "0.4.2-alpha.0.87+26.3"
-path = "mods/c2me-fabric-mc26.3-0.4.2-alpha.0.87.jar"
-file_size = 3949341
-sha1 = "7e75b4c146cfdcf5fbb5721ed3b17d0d8618f9c4"
-sha512 = "918fd0bfc25618c523374cfc7cafb6a386f71d7c47794747286a0989ed581f2b7f5251ab45760b5542e8495a8580c13c0951757326184616385a110c92906614"
-downloads = ["https://cdn.modrinth.com/data/VSNURh3q/versions/cfKRtp0m/c2me-fabric-mc26.3-0.4.2-alpha.0.87.jar"]
+requested_version = "0.4.2-alpha.0.170+26.4.1"
+path = "mods/c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar"
+file_size = 4959558
+sha1 = "c3a6d76b4d62cc8531f98218e647ac55c55ccd1c"
+sha512 = "38307eafef91b3e79c71e503c8beae7c39d20cdbbe24ae9225a426c1ca0ed4f0cb5945eec15a5b399375e53d0e101c09f2d4bd28fe027b426a3034769477ab6c"
+downloads = ["https://cdn.modrinth.com/data/VSNURh3q/versions/1FcXloUB/c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar"]
 
 [file.env]
 client = "required"
@@ -63,12 +63,12 @@ server = "required"
 
 [[file]]
 id = "fabric-api"
-requested_version = "0.161.0+26.3"
-path = "mods/fabric-api-0.161.0+26.3.jar"
-file_size = 2620967
-sha1 = "53f9ee02c3702734d90520aa8c9719bf0e1c8d4f"
-sha512 = "ed6b2586d6fde11fde8472f5a527c51e99b67026e46f94d4bfd85e7e28ce5ee299173ee16ad576ceb51f39f98d30a811086a6deb1a86a524859cc16e12da109d"
-downloads = ["https://cdn.modrinth.com/data/P7dR8mSH/versions/bNnaTiuM/fabric-api-0.161.0%2B26.3.jar"]
+requested_version = "0.170.0+26.4.1"
+path = "mods/fabric-api-0.170.0+26.4.1.jar"
+file_size = 1846790
+sha1 = "85bfba0287b1a4d69f991082adf805b609ffbb44"
+sha512 = "578441b06a128316751ee0747384d63dafac2d9af04d512ddce71fca07d23c704e457203760b9e35401e448f59962ad1899cd5edc580e1c207190e3f27c5baa9"
+downloads = ["https://cdn.modrinth.com/data/P7dR8mSH/versions/ePTbzLyF/fabric-api-0.170.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -89,12 +89,12 @@ server = "required"
 
 [[file]]
 id = "happyghastimprovements"
-requested_version = "2.2.0+26.3"
-path = "mods/happyghastimprovements-fabric-2.2.0+26.3.jar"
-file_size = 117269
-sha1 = "d30e1645939708cf208bb8f86f2b05bf0012976e"
-sha512 = "fdd983e486b49adcd1da66bee44bb98aa17fb18d3b6feb1102a417226c001715d6c0d22383851a46dd1cc94172ef6b14467d22b2fd9047b873e2781752c38c41"
-downloads = ["https://cdn.modrinth.com/data/OhsFQ3v9/versions/E9INDTpw/happyghastimprovements-fabric-2.2.0%2B26.3.jar"]
+requested_version = "2.5.0+26.4.1"
+path = "mods/happyghastimprovements-fabric-2.5.0+26.4.1.jar"
+file_size = 117252
+sha1 = "d240500f10147fa86ba7d96ee14f8899e5a43917"
+sha512 = "0c0e08a2a21ecdd34afeb78350e9f3e17e1d14842d3ea2230a0f05877f11f3225472469b970976966071c45820dfcbd5a9a662204277094a5a28e680ec3ca024"
+downloads = ["https://cdn.modrinth.com/data/OhsFQ3v9/versions/EA7htN7Y/happyghastimprovements-fabric-2.5.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -102,12 +102,12 @@ server = "required"
 
 [[file]]
 id = "jei"
-requested_version = "31.4.0.19"
-path = "mods/jei-26.3-fabric-31.4.0.19.jar"
-file_size = 2281872
-sha1 = "764657a976cb5a9d7ed8606ee9d2612a47f5971a"
-sha512 = "c73788dbe80b1dcc2dd53b9c07a21067cef1b907d31bce72ae1dd095e4efb0a409efd7fec901819445b80e22af110d7b8970fd24d85ea917268a0ab951a95185"
-downloads = ["https://cdn.modrinth.com/data/u6dRKJwZ/versions/Yxl3rgIE/jei-26.3-fabric-31.4.0.19.jar"]
+requested_version = "32.5.0.18"
+path = "mods/jei-26.4.1-fabric-32.5.0.18.jar"
+file_size = 7172571
+sha1 = "6da521c94356960b30965c69e692f2c0f5f72b44"
+sha512 = "1809a439b8958c1a2c0d47a4804c2e36e8942bc59bf38780b9ed7709b92aea72e3542d6d29e824dd5f9e62f3b927f5d778d306ee71cad77cd8cefc31604ce6fc"
+downloads = ["https://cdn.modrinth.com/data/u6dRKJwZ/versions/91ezNmj9/jei-26.4.1-fabric-32.5.0.18.jar"]
 
 [file.env]
 client = "required"
@@ -115,12 +115,12 @@ server = "required"
 
 [[file]]
 id = "kafs-valentine-special"
-requested_version = "5.3.0+26.3"
-path = "mods/kafvalentine-fabric-5.3.0+26.3.jar"
-file_size = 207932
-sha1 = "e75c536593aae02d4ac971fc5d473e1b150d3eba"
-sha512 = "ee3f0690a1a07bde4372c14381f81cd786440a008004529220c79dc2d2537324faf9ec41b2ddc41810288c02833eeaf69d5d16cdac46db354b3869a415d3a871"
-downloads = ["https://cdn.modrinth.com/data/BAlSr7dy/versions/W5AI9L3M/kafvalentine-fabric-5.3.0%2B26.3.jar"]
+requested_version = "5.8.0+26.4.1"
+path = "mods/kafvalentine-fabric-5.8.0+26.4.1.jar"
+file_size = 209743
+sha1 = "f78a69463ebd7ff04b88ef2bd595ee5f9aadc505"
+sha512 = "c298b6823ac583cf9dbc25b4d6f366284a7ca3ce86125b13c220acd44f799430c31bacec5ec2ec8ca4a6a573808a53ed10de1c9c364c4553af553b5b9bcdd7c0"
+downloads = ["https://cdn.modrinth.com/data/BAlSr7dy/versions/gx6lk18d/kafvalentine-fabric-5.8.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -128,12 +128,12 @@ server = "required"
 
 [[file]]
 id = "konfig"
-requested_version = "0.8.1+26.3"
-path = "mods/konfig-fabric-0.8.1+26.3.jar"
-file_size = 1486584
-sha1 = "c1a9eca46737e239c85bbbff4890dc64f5295e29"
-sha512 = "c342cb3c40bcce3d36dc1384840ca503631dc51d86f628bc5398a651e5caec2f77cf01e454e36879496274a5f9769d8521a40d0920f5d9c5361538cd866aede5"
-downloads = ["https://cdn.modrinth.com/data/pp7kIrlM/versions/OnaC52J0/konfig-fabric-0.8.1%2B26.3.jar"]
+requested_version = "0.13.0+26.4.1"
+path = "mods/konfig-fabric-0.13.0+26.4.1.jar"
+file_size = 1469908
+sha1 = "62a07e1386fd571dd46127eb85354d5c5c817c18"
+sha512 = "29abdd053bc70854cb5895ed1f66c36ab9de4965d2d66b91e54de0bd4bd95d50d180ba9f54dbdd5a1406f14705bb5194e65a0232d8fb0fa1bebb33876a38cec7"
+downloads = ["https://cdn.modrinth.com/data/pp7kIrlM/versions/IdDO3Eta/konfig-fabric-0.13.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -141,12 +141,12 @@ server = "required"
 
 [[file]]
 id = "liteminer"
-requested_version = "4.3.1+26.3"
-path = "mods/liteminer-fabric-4.3.1+26.3.jar"
-file_size = 180138
-sha1 = "d95139b6c6e920821e762d32425ace086f37da93"
-sha512 = "c0705de9d7805897a35be9b610608d19c40c1065f97ef6b90ab116e958edcebe0e088f215eef568ceb0d2e0663cab1e97535a8f67d03cda1d1b1bd4dd6c386a8"
-downloads = ["https://cdn.modrinth.com/data/VTnHoofC/versions/J6UOieJ4/liteminer-fabric-4.3.1%2B26.3.jar"]
+requested_version = "4.10.0+26.4.1"
+path = "mods/liteminer-fabric-4.10.0+26.4.1.jar"
+file_size = 199107
+sha1 = "8c6480d460dba11c5b91b1198f1890b90ed4f008"
+sha512 = "3afc00382eafee50b6f25b4b3d7166283e8b06717fc3bfe409fb5c30c6cb8c386fbf4ed21e183276b0088818699673db0ab2e28ee6c1dc0b6bdab1e1880372a4"
+downloads = ["https://cdn.modrinth.com/data/VTnHoofC/versions/Cf5q1SOd/liteminer-fabric-4.10.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -154,12 +154,25 @@ server = "required"
 
 [[file]]
 id = "lithium"
-requested_version = "mc26.3-0.26.1-fabric"
-path = "mods/lithium-fabric-0.26.1+mc26.3.jar"
-file_size = 915429
-sha1 = "91e91c955650afaf98e4acebee060a58ac99ade5"
-sha512 = "acbb9b037a203f005e03a20bf1d9866019384abb5ad27664808a12b919639a2501ecb52f8f0d77d27e1409935b0dbdbb70e01ac466480c0ae421ee403f649c59"
-downloads = ["https://cdn.modrinth.com/data/gvQqBUqZ/versions/WXHRsMRl/lithium-fabric-0.26.1%2Bmc26.3.jar"]
+requested_version = "mc26.4-0.27.1-fabric"
+path = "mods/lithium-fabric-0.27.1+mc26.4.jar"
+file_size = 926695
+sha1 = "990e22075068ae96cbf3c2f4400fd8e1fc893f64"
+sha512 = "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a"
+downloads = ["https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar"]
+
+[file.env]
+client = "required"
+server = "required"
+
+[[file]]
+id = "mezzconfig"
+requested_version = "0.7.6"
+path = "mods/mezz_config-26.4.1-fabric-0.7.6.jar"
+file_size = 390538
+sha1 = "1f4b22af9b9eb7403b2432ea09d76c9c476aeecd"
+sha512 = "9d6cb5097bddbc1c3e42ffd252fdffb27a0e7ecbfac5dca84c8be9cc606eed937ed6ceafef8af27db702afc8b0384c0ba91a22b34a3db59af89589f3e2874fa1"
+downloads = ["https://cdn.modrinth.com/data/7tEfOcA7/versions/KqcEYBc0/mezz_config-26.4.1-fabric-0.7.6.jar"]
 
 [file.env]
 client = "required"
@@ -167,12 +180,12 @@ server = "required"
 
 [[file]]
 id = "mochila"
-requested_version = "6.2.0+26.3"
-path = "mods/mochila-fabric-6.2.0+26.3.jar"
-file_size = 231351
-sha1 = "9c688deb75d857f7a47dde787bb7f45dc837393c"
-sha512 = "2548bf76531c9f6c15ff3cbe91b16f325207ae18e9d233f7a8a97a8bab084befb1d3cbff28f48e8e59bff0e3bff4d63a0e6cdb298e07164272be276c7bebffa0"
-downloads = ["https://cdn.modrinth.com/data/IWGxWQWM/versions/op7wwkUJ/mochila-fabric-6.2.0%2B26.3.jar"]
+requested_version = "6.6.0+26.4.1"
+path = "mods/mochila-fabric-6.6.0+26.4.1.jar"
+file_size = 246175
+sha1 = "137c77e83ec9d4afe463734c347dd4ad99d6d7d2"
+sha512 = "a476d53777e51cd21b52ef0ec3ec1ffb9493c32070dd1e3ebc8f3278b02076a115e5af3045782f0a4fdfcf682e30173cc4f0220cbe89b171ea0f9cc22f76e187"
+downloads = ["https://cdn.modrinth.com/data/IWGxWQWM/versions/y64FA4IJ/mochila-fabric-6.6.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -180,12 +193,12 @@ server = "required"
 
 [[file]]
 id = "snapshears"
-requested_version = "5.2.0+26.3"
-path = "mods/snapshears-fabric-5.2.0+26.3.jar"
-file_size = 173726
-sha1 = "6527481898ed3939662b3fa79c8d266dc3eb538f"
-sha512 = "f3eef8f7ed872a403d1ce40c935016d6c415c5f871743a4bdbb41bf5a4fbe833300222a7b06d31b31c0ff94d9bd3f04779deb9b925fbbdb35ac6448e9b0b0845"
-downloads = ["https://cdn.modrinth.com/data/yiKUfwkf/versions/HcUgdrI0/snapshears-fabric-5.2.0%2B26.3.jar"]
+requested_version = "5.6.0+26.4.1"
+path = "mods/snapshears-fabric-5.6.0+26.4.1.jar"
+file_size = 178180
+sha1 = "adb620836e3aeb505d3c791d34a163300babf4e9"
+sha512 = "9d1cda6f9e1fc2f89c25e93823c5603b51246641a51836b82c6b7984c7e6b9d2533b0512749ecfeb0405d7b9bd2d24bb65121b83c2a8f6826461538e69f394ab"
+downloads = ["https://cdn.modrinth.com/data/yiKUfwkf/versions/hjmTTd9k/snapshears-fabric-5.6.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -193,12 +206,12 @@ server = "required"
 
 [[file]]
 id = "sound-physics-remastered"
-requested_version = "fabric-1.5.1+26.3"
-path = "mods/sound-physics-remastered-fabric-1.5.1+26.3.jar"
-file_size = 201641
-sha1 = "6259b275cda55f802cdb898729e88fd33f437310"
-sha512 = "c6bbe6e2018a19fa98e9590f17feeac17ccea4eb2327f23915a4c112f4a7ed99220f99b9d2a9ee3c9a9919a847a8965d9d82aaee67371d4d8d675b3fcf4b46a5"
-downloads = ["https://cdn.modrinth.com/data/qyVF9oeo/versions/9loJgQlO/sound-physics-remastered-fabric-1.5.1%2B26.3.jar"]
+requested_version = "fabric-1.5.5+26.4.1"
+path = "mods/sound-physics-remastered-fabric-1.5.5+26.4.1.jar"
+file_size = 207097
+sha1 = "aaafa6e89010ebc50c40f76587533dd8dab8f506"
+sha512 = "8493aa319578cfa49b093c28ead2ca7e60fbc40eb58e158d5614c7f5a977ced4cdebb7915de26856fcc9dd7105e129a6b81b97e3a28c1a53ae666a589127e592"
+downloads = ["https://cdn.modrinth.com/data/qyVF9oeo/versions/7Btn3DqG/sound-physics-remastered-fabric-1.5.5%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -206,12 +219,12 @@ server = "required"
 
 [[file]]
 id = "torch-toss"
-requested_version = "5.3.0+26.3"
-path = "mods/torchtoss-fabric-5.3.0+26.3.jar"
-file_size = 210571
-sha1 = "88533c0b8cf6d33f7adbaa637c48d63216f7c34a"
-sha512 = "f19acde7715d953c4ab5adcbb875053caf5078d923c1e3e746caeb5417b6dc863d2868c4b0fffbe9f910d4b1bf429a807a37de55047444dcc099fd0fc8861fa6"
-downloads = ["https://cdn.modrinth.com/data/AIYW9sHq/versions/vjPuqVHC/torchtoss-fabric-5.3.0%2B26.3.jar"]
+requested_version = "5.7.0+26.4.1"
+path = "mods/torchtoss-fabric-5.7.0+26.4.1.jar"
+file_size = 51382
+sha1 = "edb33783cd952590513794a4c3474c0c62eff43c"
+sha512 = "89e5c413f9b2d1968c1c42a42d1ebf3933bac700b3df5d9a1f5bfc8d115385d062048a2fa16e63421c24e08da217eadd83954049b6912700601a8fa1247fcb66"
+downloads = ["https://cdn.modrinth.com/data/AIYW9sHq/versions/QWJBwuHL/torchtoss-fabric-5.7.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -219,12 +232,12 @@ server = "required"
 
 [[file]]
 id = "3dskinlayers"
-requested_version = "1.11.3"
-path = "mods/skinlayers3d-fabric-1.11.3-mc26.3.jar"
-file_size = 1890220
-sha1 = "31ee367d5900d20a77c9c610cdd6dc9361c26865"
-sha512 = "5217aac8fc55952d5837932fbad3eb2d8a2211a57ff602db9be7a0e2678ea90f11cc5c37d4e44abee835f7831508af770c1ba6334dd2933290fe6699978f4118"
-downloads = ["https://cdn.modrinth.com/data/zV5r3pPn/versions/G8BCRxv5/skinlayers3d-fabric-1.11.3-mc26.3.jar"]
+requested_version = "1.12.0"
+path = "mods/skinlayers3d-fabric-1.12.0-mc26.4.jar"
+file_size = 1897375
+sha1 = "6a93672a183da3e6832a0901bbd077c09a919a33"
+sha512 = "808a7ae614e520031173907ba07765061f780d340feee845aa32f27bcec6b91f176a2ccfba26a5286f19bb602d7b58c720bd827e4bf53a57262efe7b948ce538"
+downloads = ["https://cdn.modrinth.com/data/zV5r3pPn/versions/FkP6Rsat/skinlayers3d-fabric-1.12.0-mc26.4.jar"]
 
 [file.env]
 client = "required"
@@ -232,12 +245,13 @@ server = "unsupported"
 
 [[file]]
 id = "ambientsounds"
-requested_version = "6.3.6"
-path = "mods/AmbientSounds_FABRIC_v6.3.6_mc26.3.jar"
-file_size = 84821608
-sha1 = "2b2e14a4aad85da51bf11a3bd84bdff06a14260e"
-sha512 = "05b42fe2a86ef4e82958ee9a065b666e5a726c58affb0ef92bdea84a2598240dbef2dc2b83c476ece5a88d7365973f56c349175d90aaa04fc9d9241855854fea"
-downloads = ["https://cdn.modrinth.com/data/fM515JnW/versions/Rpue6AYp/AmbientSounds_FABRIC_v6.3.6_mc26.3.jar"]
+requested_version = "6.4.1"
+minecraft = "26.4"
+path = "mods/AmbientSounds_FABRIC_v6.4.1_mc26.4.jar"
+file_size = 85243810
+sha1 = "d9d49c18231c4e3e8bca6db741a058fcb223eda6"
+sha512 = "2716bddc86fa0a294d340367a9499eebc6b9d5971cbca27f34cb68d97817a59f8200c26a9f2e63727328b8ef733d399a4b2184b64ff73aa6d63f3331bc355007"
+downloads = ["https://cdn.modrinth.com/data/fM515JnW/versions/KSL0eIGu/AmbientSounds_FABRIC_v6.4.1_mc26.4.jar"]
 
 [file.env]
 client = "required"
@@ -245,12 +259,13 @@ server = "unsupported"
 
 [[file]]
 id = "borderless-fullscreen"
-requested_version = "2.5.0-26.3"
-path = "mods/BorderlessFullscreen-v2.5.0-mc26.3.jar"
-file_size = 190919
-sha1 = "45b18abe90621e9b92b6efb2dc2a3b2916e5da44"
-sha512 = "e7658cdf4099cce45df73fdd1ab713174f329d52e3dfd3e414edec7c0981007ae03df697f56c8a7bbc6abd36273f1b9185238becc7e5733d38eadbdc94575b3f"
-downloads = ["https://cdn.modrinth.com/data/UIexcMP1/versions/MIUZvHmM/BorderlessFullscreen-v2.5.0-mc26.3.jar"]
+requested_version = "2.5.1-26.4"
+minecraft = "26.4"
+path = "mods/BorderlessFullscreen-v2.5.1-mc26.4.jar"
+file_size = 191395
+sha1 = "be74ef4c3367a414e694dcb494be2812a4cea617"
+sha512 = "f35c993a8be8d806b88a6dcb2d319daea9e61c6097c7353432dbd664246e3f2637e4240c804b5286139f3732d9c449de512b43713a401b9a88d9c6c7c1fdc144"
+downloads = ["https://cdn.modrinth.com/data/UIexcMP1/versions/fhsrITo0/BorderlessFullscreen-v2.5.1-mc26.4.jar"]
 
 [file.env]
 client = "required"
@@ -258,25 +273,12 @@ server = "unsupported"
 
 [[file]]
 id = "chat-heads"
-requested_version = "1.2.9"
-path = "mods/chat_heads-1.2.9-fabric-26.3.jar"
-file_size = 94700
-sha1 = "60d0415cbb9932789ff9ed03d3fcdee250a72d7c"
-sha512 = "48609b7e307c2176e933d3f4e93f0518be1a056b8ed3a1b10c1c1aea15bc486f7525f32d97e96db24e2a51cf197eae72e0f3e1a837b5666ac65c5d1b97a8e526"
-downloads = ["https://cdn.modrinth.com/data/Wb5oqrBJ/versions/R2zOq4xG/chat_heads-1.2.9-fabric-26.3.jar"]
-
-[file.env]
-client = "required"
-server = "unsupported"
-
-[[file]]
-id = "cleancut"
-requested_version = "8.1.0+26.3-fabric"
-path = "mods/cleancut-fabric-26.3-8.1.0+26.3.jar"
-file_size = 17720
-sha1 = "7ef798be8ae3e3c6638ad36e3f363274eca2d8d8"
-sha512 = "dbc45bda09aa24ec0d00c17c7f00818cb1f2d7e416d0dfd1d7e0f4fe317c9bbb4b14f1c07efbd6aadadb60d3d7d12fe4fb85a76c9ee1b9324f798ec7f5bb9ac3"
-downloads = ["https://cdn.modrinth.com/data/CCNUnbXG/versions/eCcZrbpW/cleancut-fabric-26.3-8.1.0%2B26.3.jar"]
+requested_version = "1.3.5"
+path = "mods/chat_heads-1.3.5-fabric-26.4.jar"
+file_size = 99384
+sha1 = "06cc62028202a2ea91ece49473e3f4d47e645991"
+sha512 = "5c49dda65b2dcee885fa3dd938ff9008a3ff6fa1a237f9c84f1ed7967e612a6941b1f56f386c638619d09ff1e0cfc27e562c1729d00f118500008855bf092fa3"
+downloads = ["https://cdn.modrinth.com/data/Wb5oqrBJ/versions/m4bPmUZV/chat_heads-1.3.5-fabric-26.4.jar"]
 
 [file.env]
 client = "required"
@@ -284,12 +286,12 @@ server = "unsupported"
 
 [[file]]
 id = "cloth-config"
-requested_version = "26.3.158+fabric"
-path = "mods/cloth-config-26.3.158.jar"
-file_size = 1134981
-sha1 = "41596f189fbea3bb835a8fd62619ee4092ff4882"
-sha512 = "baceff3b69ac4277831b7fc150a485e54492d987e778a33330a3b75354bcf2b3d0c968519645be919013243e766a35cf638caa418a46a9f81c9099f0728d3d03"
-downloads = ["https://cdn.modrinth.com/data/9s6osm5g/versions/eZ3xIIuk/cloth-config-26.3.158.jar"]
+requested_version = "26.4.173+fabric"
+path = "mods/cloth-config-fabric-26.4.173.jar"
+file_size = 1134145
+sha1 = "44656f1ca921a2847c18b8e4ae09cd5f6372b4c3"
+sha512 = "8531e02454f7385ed74e94045ec4e67752d229d28e6486c0b4a51b37a2acb61394427fef2613772212f0fbdb8b10d5822fc96d8c7d7ca72cffee3f9f46a6c4a1"
+downloads = ["https://cdn.modrinth.com/data/9s6osm5g/versions/FFM7lJli/cloth-config-fabric-26.4.173.jar"]
 
 [file.env]
 client = "required"
@@ -297,12 +299,12 @@ server = "unsupported"
 
 [[file]]
 id = "controlling"
-requested_version = "26.3.3"
-path = "mods/Controlling-fabric-26.3-26.3.3.jar"
-file_size = 86861
-sha1 = "232a2b50b30b9922be9074a82e74f7424d885e33"
-sha512 = "63f1f0c9371281c272b9afc95d45d758f83d4a42c469f0fa4a95496856ca0d06afc3871e694f213b26be050a7df5d68bd7a7404eea0e86a239a59eb556d5fbd2"
-downloads = ["https://cdn.modrinth.com/data/xv94TkTM/versions/4QeVlQxd/Controlling-fabric-26.3-26.3.3.jar"]
+requested_version = "26.4.1"
+path = "mods/Controlling-fabric-26.4.1-26.4.1.jar"
+file_size = 87288
+sha1 = "ea0ff922117ffcdc4fd4fa72892d08cd77ab6cc8"
+sha512 = "f11a86c082f48e4304c92f50c8f4b8e038fbc1d249eac7b0364d6d3a88fde1e7a8cb3cacfe85b520ace52544f46e7cb04149594b963291dbcfae6ab26ac37398"
+downloads = ["https://cdn.modrinth.com/data/xv94TkTM/versions/JlOaVcRt/Controlling-fabric-26.4.1-26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -310,12 +312,13 @@ server = "unsupported"
 
 [[file]]
 id = "creativecore"
-requested_version = "2.14.16"
-path = "mods/CreativeCore_FABRIC_v2.14.16_mc26.3.jar"
-file_size = 1387375
-sha1 = "80a0fc2ac1269e037b044dc70b416a6e7a625647"
-sha512 = "49f6cf95952da04330759bb4df4875c15d775e0baf59b19a55e90446a73067f458c83a08b10945a8be815e1bb16cc19ec40c5f42d91331aae4a4de2e77ab5987"
-downloads = ["https://cdn.modrinth.com/data/OsZiaDHq/versions/cBV3NfW1/CreativeCore_FABRIC_v2.14.16_mc26.3.jar"]
+requested_version = "2.14.28"
+minecraft = "26.4"
+path = "mods/CreativeCore_FABRIC_v2.14.28_mc26.4.jar"
+file_size = 1422944
+sha1 = "2a73c4d534b6d21db1b67a4cf5e591828acfb237"
+sha512 = "ec3b087144fba73345506c41c746073be1e27f585f30a0150a72b8fc19776a78eab91475457118a78cdc63f23fbb825a5ae0719943d2468f4326fe6a763c8ac2"
+downloads = ["https://cdn.modrinth.com/data/OsZiaDHq/versions/sNncWsDz/CreativeCore_FABRIC_v2.14.28_mc26.4.jar"]
 
 [file.env]
 client = "required"
@@ -323,12 +326,12 @@ server = "unsupported"
 
 [[file]]
 id = "entityculling"
-requested_version = "1.11.2"
-path = "mods/entityculling-fabric-1.11.2-mc26.3.jar"
-file_size = 1508273
-sha1 = "f2196e803fe77cfbb62c4a2acb64803d98b4f61c"
-sha512 = "c5d8947cb022f8baed4bf17e38ca598c56b8049871e7e47fb462bcecc9bc01e7eb75290494199fcb1aa73f5e37f93a296211ba78c9dd2a5bff30d5eed497ebcc"
-downloads = ["https://cdn.modrinth.com/data/NNAgCjsB/versions/F4loCvYt/entityculling-fabric-1.11.2-mc26.3.jar"]
+requested_version = "1.12.3"
+path = "mods/entityculling-fabric-1.12.3-mc26.4.jar"
+file_size = 1525850
+sha1 = "e4125a71ac38e06a85d3bef9e2dc0f18558dbebb"
+sha512 = "5daf2bded02d9c6648bea87febe9d2d5a870b66c36057543126bfb16efe10201ade14fd86a0627c4216f080c2f1cee405217205595d0cba51ef593e5de39d44f"
+downloads = ["https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar"]
 
 [file.env]
 client = "required"
@@ -336,12 +339,12 @@ server = "unsupported"
 
 [[file]]
 id = "gentlehurtcam"
-requested_version = "2.2.0+26.3"
-path = "mods/gentlehurtcam-fabric-2.2.0+26.3.jar"
-file_size = 29661
-sha1 = "57700a9e89abf5e2ef2b60b7478666ee40ad7ecd"
-sha512 = "25a66e2a8cd0f6786c4ec74fa1a1edbf07158b1ad7bcb25c62e1970dc60228614b32fa1d60df77944eca255a9d12b516f5da4207ce8c16aef870183d259ebbbd"
-downloads = ["https://cdn.modrinth.com/data/WqioinYz/versions/AIXEmANd/gentlehurtcam-fabric-2.2.0%2B26.3.jar"]
+requested_version = "2.5.0+26.4.1"
+path = "mods/gentlehurtcam-fabric-2.5.0+26.4.1.jar"
+file_size = 29670
+sha1 = "c2ae94e9216bbfe69b4ab69562f84e0dae5d84a7"
+sha512 = "c043aaccd98607c187f46eada90ed8e4ed10297d34cb0533020c6a1fac818a889b0354b8ec15b192f0fce30178b557e65487f7e3a36a85e964429529ac7b86ef"
+downloads = ["https://cdn.modrinth.com/data/WqioinYz/versions/nL6SwCud/gentlehurtcam-fabric-2.5.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -349,12 +352,12 @@ server = "unsupported"
 
 [[file]]
 id = "immediatelyfast"
-requested_version = "1.17.1+26.3-fabric"
-path = "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar"
-file_size = 99586
-sha1 = "f565bbeb201f2305e81761429d3f1f47e1c3a321"
-sha512 = "8e139589fd995bce3d485a34d92a07243964212f7ed2e4fc2f6de5b9a74d0f59b03252e7ce40c64e006cf3e21bed5de27b830d33ef048b286e041f6178ad8428"
-downloads = ["https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar"]
+requested_version = "1.18.0+26.4-fabric"
+path = "mods/ImmediatelyFast-Fabric-1.18.0+26.4.jar"
+file_size = 105392
+sha1 = "36d1c9a9efe160e0df613127f373d9b47af2b72d"
+sha512 = "b17df2327e6053c9568cbee7bcd0f283b93f9520ebc70b5cfcd1499261ef8253d6216d932b1a288b561b2809c35804688df7f6948dae16f55a733d0b8be9895f"
+downloads = ["https://cdn.modrinth.com/data/5ZwdcRci/versions/VMPIPJjH/ImmediatelyFast-Fabric-1.18.0%2B26.4.jar"]
 
 [file.env]
 client = "required"
@@ -362,12 +365,12 @@ server = "unsupported"
 
 [[file]]
 id = "iris"
-requested_version = "1.11.6+26.3-fabric"
-path = "mods/iris-fabric-1.11.6+mc26.3.jar"
-file_size = 2849091
-sha1 = "63493cf8c58754bf6b9db297b895aeb17393e4df"
-sha512 = "cd0fdc5a275a851b3d72e3e699c957671f293f5c87951736ad83adcdabaa58f533e9791110a227c7817b312269c32c063121b183a39d8c11a22e55d2c76cdb25"
-downloads = ["https://cdn.modrinth.com/data/YL57xq9U/versions/bAdKrpw8/iris-fabric-1.11.6%2Bmc26.3.jar"]
+requested_version = "1.12.5+26.4.1-fabric"
+path = "mods/iris-fabric-1.12.5+mc26.4.1.jar"
+file_size = 3358877
+sha1 = "add77f9aecc9426eb8ed566d90115a2b88c672fa"
+sha512 = "3b5e22f800751527dc4aec523b63cee8f227de561f191b639a82fc82439a53e3a6bfc3be9388c811511076c61744489e3c9d273c5c954f4ee3c70c81d5c0e0a2"
+downloads = ["https://cdn.modrinth.com/data/YL57xq9U/versions/nBF8yX1c/iris-fabric-1.12.5%2Bmc26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -375,12 +378,12 @@ server = "unsupported"
 
 [[file]]
 id = "kaf-hud"
-requested_version = "6.2.0+26.3"
-path = "mods/kafhud-fabric-6.2.0+26.3.jar"
-file_size = 215098
-sha1 = "8aed1a006e42fbcdd6521a57ec9d8e373aa96e46"
-sha512 = "032bb604b6140a949571b4b18584d5b30b8407062cba6c7b215e8b2989c7b4be507fe61da1480b4cdf5f59707939434933233b9b200031b49f61a3a3ea0f6955"
-downloads = ["https://cdn.modrinth.com/data/fKUQuZsL/versions/bPPf3H7Q/kafhud-fabric-6.2.0%2B26.3.jar"]
+requested_version = "6.5.0+26.4.1"
+path = "mods/kafhud-fabric-6.5.0+26.4.1.jar"
+file_size = 215180
+sha1 = "37eae4805214b8648fab99e73f1b439fec6bbe10"
+sha512 = "4e5331b41e425ef9da0c443733469298520aaeb606922c12b6783cb9bebf084a45e6b900dbf7a5ba13717b7a0b59feb0a21ba7449dbfa6a2cc6a6dbcf26e65a1"
+downloads = ["https://cdn.modrinth.com/data/fKUQuZsL/versions/xxsvUduX/kafhud-fabric-6.5.0%2B26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -388,12 +391,12 @@ server = "unsupported"
 
 [[file]]
 id = "lambdynamiclights"
-requested_version = "4.13.0+26.3"
-path = "mods/lambdynamiclights-4.13.0+26.3.jar"
-file_size = 1345715
-sha1 = "18c8ab40f03219bfcf809a83db6e3958ed8bb866"
-sha512 = "67c37ca7d619bd7f2b0dc02217070c20e34fb3bb3363d4e23f5ef9ca90b1b58adb223fab73639a3499d366497316f1eb297d2759f3ffb976467b4759f784619d"
-downloads = ["https://cdn.modrinth.com/data/yBW8D80W/versions/rylKnJ4M/lambdynamiclights-4.13.0%2B26.3.jar"]
+requested_version = "4.14.1+26.4"
+path = "mods/lambdynamiclights-4.14.1+26.4.jar"
+file_size = 1353027
+sha1 = "92a00d7d4c283525d4c872313c30081ade8a5f95"
+sha512 = "9f52e496d89869ef23d307f9a7074bab547868bede750edf926572ece71fd6877c7cc700856c9336079098a0f75c0ecdca0c01d20175ff546d473bc5f830d89c"
+downloads = ["https://cdn.modrinth.com/data/yBW8D80W/versions/i3VUuG4o/lambdynamiclights-4.14.1%2B26.4.jar"]
 
 [file.env]
 client = "required"
@@ -401,12 +404,12 @@ server = "unsupported"
 
 [[file]]
 id = "modmenu"
-requested_version = "21.0.0-beta.1"
-path = "mods/modmenu-21.0.0-beta.1.jar"
-file_size = 856788
-sha1 = "e75cdab1860f1efd2ac29876512f6d7da9edefdb"
-sha512 = "f56cf8d2d1daaf5de33a9615d75fa70aae9502144c3c605973ae627c9c67750bf181e1a83b37583582414fb7626487a2850a3bc88c2b34ea54a46f91ca6802b4"
-downloads = ["https://cdn.modrinth.com/data/mOgUt4GM/versions/lcxkZSq6/modmenu-21.0.0-beta.1.jar"]
+requested_version = "22.0.0-rc.3"
+path = "mods/modmenu-22.0.0-rc.3.jar"
+file_size = 897775
+sha1 = "631068e0ecc6f3f5a012dbb0f05ffcbf47bc7dd6"
+sha512 = "98e752119c77a9bc2ff455edfff0c011ca7de94f3fc3121fb9cd397addb920d5d5196b64cd2d37f9ee87df4fa59a515b80ae58b7aa1a97e63554ce49b36e9db3"
+downloads = ["https://cdn.modrinth.com/data/mOgUt4GM/versions/YGfRZrvk/modmenu-22.0.0-rc.3.jar"]
 
 [file.env]
 client = "required"
@@ -414,12 +417,12 @@ server = "unsupported"
 
 [[file]]
 id = "mouse-tweaks"
-requested_version = "26.3-2.31-fabric"
-path = "mods/MouseTweaks-fabric-mc26.3-2.31.jar"
-file_size = 74569
-sha1 = "65c0f5588900e7ade476164ec4915bfab52c129a"
-sha512 = "61c011308b5d1d0b2163473cbbc1ad0f1b3ac873b77e3e9ff67ccb437a946fbe5f34077281ebd2b91647324969d319f6499ac4b319cfcb9ea027bac47a52c081"
-downloads = ["https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar"]
+requested_version = "26.4-2.32-fabric"
+path = "mods/MouseTweaks-fabric-mc26.4-2.32.jar"
+file_size = 75034
+sha1 = "aea277ce9295e7ad93cc6430625113fd2eac0039"
+sha512 = "477d3fe9589d2fee884d52fb074ec4371792f96fbf0441a044afe1dbfe1379f8504f48bcd85bc5add62042819b5a7fe63c8a7b86ab786abdadbdee6b13dac3d9"
+downloads = ["https://cdn.modrinth.com/data/aC3cM3Vq/versions/pzdze2tj/MouseTweaks-fabric-mc26.4-2.32.jar"]
 
 [file.env]
 client = "required"
@@ -427,12 +430,12 @@ server = "unsupported"
 
 [[file]]
 id = "mru"
-requested_version = "1.0.40+26.3-fabric"
-path = "mods/mru-1.0.40+26.3-fabric.jar"
-file_size = 155969
-sha1 = "3731f51bdf7cdaeb6d40da5ead6a04a13cbe0a97"
-sha512 = "e6e93df8665210d5799cfbc65e26de8d0aebe63bec967d1fc5141f2f2cbe18a96b6001f6eeca2f592c43bf75d001772b68ec659fd3c33b5b2828f31e4731b916"
-downloads = ["https://cdn.modrinth.com/data/SNVQ2c0g/versions/HkMgHjqJ/mru-1.0.40%2B26.3-fabric.jar"]
+requested_version = "1.0.47+26.4-fabric"
+path = "mods/mru-1.0.47+26.4-fabric.jar"
+file_size = 169169
+sha1 = "88b6267e988dc4d5a1edbd93144c6d75b7bc1de6"
+sha512 = "2fe2bfca72ec76bae14a799b8e635fa3aba9d07656a98485a1dad94fad8919f37da06bfd7b2cfcb95ee49cb42df8ac7993b3d267f6476ce9eb9056872bfad5ed"
+downloads = ["https://cdn.modrinth.com/data/SNVQ2c0g/versions/7F7oXO1E/mru-1.0.47%2B26.4-fabric.jar"]
 
 [file.env]
 client = "required"
@@ -440,12 +443,12 @@ server = "unsupported"
 
 [[file]]
 id = "ok-zoomer"
-requested_version = "19.0.0-beta.2"
-path = "mods/ok_zoomer-19.0.0-beta.2.jar"
-file_size = 228580
-sha1 = "ad77ff239ebee559f46d78f45faf86c4738a47c7"
-sha512 = "1e3b127e74f497c51ef0e99a08301ae9ce1778f4b2909c11fbc9ebc75c8051520f2a2b6f52af6e4171b0272d4f2237c6103571f001052df55b5ea8058e12abc4"
-downloads = ["https://cdn.modrinth.com/data/aXf2OSFU/versions/3UXOK2JF/ok_zoomer-19.0.0-beta.2.jar"]
+requested_version = "20.0.0-beta.1"
+path = "mods/ok_zoomer-20.0.0-beta.1.jar"
+file_size = 231947
+sha1 = "ba61b6c3d788f12fe5340ac5bf1574500e92536a"
+sha512 = "3e356a9d04d26770aa80176bca407edd1aa7f2c26a03feb0afd2fdbe84cb6b305d2dff0211165c074a074257aab39120f9fa1e931cdba2af6f63960eefc56856"
+downloads = ["https://cdn.modrinth.com/data/aXf2OSFU/versions/L2U9vHX0/ok_zoomer-20.0.0-beta.1.jar"]
 
 [file.env]
 client = "required"
@@ -453,12 +456,12 @@ server = "unsupported"
 
 [[file]]
 id = "presence-footsteps"
-requested_version = "1.14.0+26.3"
-path = "mods/PresenceFootsteps-1.14.0+26.3.jar"
-file_size = 5760504
-sha1 = "2747a6c39d42ef4024a26bb43fc17be5f1eb86b5"
-sha512 = "70525da0c631f50608b67ecdfe62fd9410fdec7bc95510946716a6465cc109fe6b93be7c75022c47a0036f9954ff5912567a393e1356a75940e9b1da5580698b"
-downloads = ["https://cdn.modrinth.com/data/rcTfTZr3/versions/UUNiN7Tm/PresenceFootsteps-1.14.0%2B26.3.jar"]
+requested_version = "1.15.0+26.4"
+path = "mods/PresenceFootsteps-1.15.0+26.4.jar"
+file_size = 5774723
+sha1 = "4671c3d2c065e19656589eb46beb38798116e322"
+sha512 = "0598b4414c49ae6046faec03b9ba1cc8f5519cf596a910d824359580c73c1298e2f4d54e0a8136524d5346c08ec197381a8194e9cb4df557ed694d41776e057c"
+downloads = ["https://cdn.modrinth.com/data/rcTfTZr3/versions/aJZyhTdm/PresenceFootsteps-1.15.0%2B26.4.jar"]
 
 [file.env]
 client = "required"
@@ -466,12 +469,12 @@ server = "unsupported"
 
 [[file]]
 id = "rrls"
-requested_version = "5.2.8+mc26.3"
-path = "mods/rrls-5.2.8+mc.26.3.jar"
-file_size = 117764
-sha1 = "2b86b92f9c3ad773f5c7d751cee0512ebaccaf60"
-sha512 = "642eea5dac162c7273f2426cbe3c38d7239a4630924ce05e91ea43bb1e8bca4d780594c4bd8728bd9239eda6859c167b79e6dee3cdb4ed3f0b118186c4e311a9"
-downloads = ["https://cdn.modrinth.com/data/ZP7xHXtw/versions/CAVJGGfj/rrls-5.2.8%2Bmc.26.3.jar"]
+requested_version = "5.3.0+mc26.4.1"
+path = "mods/rrls-5.3.0+mc.26.4.1.jar"
+file_size = 116266
+sha1 = "c3f5384a2f08c569cda4437e21826b70ec21d752"
+sha512 = "04f8dfc82fc546835fd1b7d7ef41cf5748268ab29c9111acbf52c131c7fdcfc5a9ab333caf59c3c9f4ba98b38702b55273651ccba7c9bf3b084634737c5af732"
+downloads = ["https://cdn.modrinth.com/data/ZP7xHXtw/versions/GUKfzL0X/rrls-5.3.0%2Bmc.26.4.1.jar"]
 
 [file.env]
 client = "required"
@@ -479,12 +482,12 @@ server = "unsupported"
 
 [[file]]
 id = "searchables"
-requested_version = "1.0.2"
-path = "mods/Searchables-fabric-26.3-1.0.2.jar"
-file_size = 79608
-sha1 = "47372e0b6c78ca12651cac46d2cc0e9cdfa4dd7b"
-sha512 = "0c2afb2c00ceca7ecef5d4eefe63eda76b5383047c4673b81ee5ed3d19c7bb22eca75289263bf7d892ea87e7e47afc76874a139da73b56d05a130b79c4f8e195"
-downloads = ["https://cdn.modrinth.com/data/fuuu3xnx/versions/RlPMfNdS/Searchables-fabric-26.3-1.0.2.jar"]
+requested_version = "1.0.1"
+path = "mods/Searchables-fabric-26.4.1-1.0.1.jar"
+file_size = 79825
+sha1 = "d0a0782a92f0e568ce84ba3e9d51e29b4563c951"
+sha512 = "6d49bef3231dc0f6dbb54ee2f18bb2642a496e591a973dba13117a1f0b039caab776c5bfd6019da34c98ae88d47e109686faac4b6743eaf2b9e41ddbe1567ca6"
+downloads = ["https://cdn.modrinth.com/data/fuuu3xnx/versions/ttRU5elY/Searchables-fabric-26.4.1-1.0.1.jar"]
 
 [file.env]
 client = "required"
@@ -492,12 +495,12 @@ server = "unsupported"
 
 [[file]]
 id = "sodium"
-requested_version = "mc26.3-0.9.2-fabric"
-path = "mods/sodium-fabric-0.9.2+mc26.3.jar"
-file_size = 1908068
-sha1 = "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
-sha512 = "f3f260f204b8ce5e8777c2c73f537956755ec61f3817b0b78b5e5568e8aa40f14891f146475075109747665c7c88a45ca0ca9a8df3c68d79c58ecdaa8d8c4b93"
-downloads = ["https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar"]
+requested_version = "mc26.4-0.9.4-fabric"
+path = "mods/sodium-fabric-0.9.4+mc26.4.jar"
+file_size = 2228088
+sha1 = "db5d21e783f2cf8d8beaaca2e4e41acf39368463"
+sha512 = "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391"
+downloads = ["https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar"]
 
 [file.env]
 client = "required"
@@ -505,12 +508,12 @@ server = "unsupported"
 
 [[file]]
 id = "sound"
-requested_version = "2.5.2+edge+26.3-fabric"
-path = "mods/sounds-2.5.2+edge+26.3-fabric.jar"
-file_size = 8141790
-sha1 = "babc5f6ef58c83795731681e26cc4c2012e4c581"
-sha512 = "05743eeaa79de02d72a1286d3a0c0ad44868ed8bc7ee51390c1af6149a2a94d900fdc3e6a5f81773ad36e748b666512a2e2695b7678c4ac411ea972d2415e761"
-downloads = ["https://cdn.modrinth.com/data/ZouiUX7t/versions/3LGfci4v/sounds-2.5.2%2Bedge%2B26.3-fabric.jar"]
+requested_version = "2.7.1+26.4-fabric"
+path = "mods/sounds-2.7.1+26.4-fabric.jar"
+file_size = 8152585
+sha1 = "9d27802ac2d0464f0595f38ca2718a9ece538132"
+sha512 = "b415bddfab405180c7d210da0f605e681787e4be34ea4c8d2170ef0080a0331e08d575b0a1e4d18c7da0a9261d01338b0a5c0f787758f95ac65e0eb309f19cbe"
+downloads = ["https://cdn.modrinth.com/data/ZouiUX7t/versions/SrUFUAET/sounds-2.7.1%2B26.4-fabric.jar"]
 
 [file.env]
 client = "required"
@@ -518,12 +521,13 @@ server = "unsupported"
 
 [[file]]
 id = "yacl"
-requested_version = "3.9.7+26.3-fabric"
-path = "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
-file_size = 1125377
-sha1 = "e54d86dd4a78f95cd6ec0309d96fae01e661c00d"
-sha512 = "f3957028dd31cae78f08aee3e768f61bd12c4c8423257d357bc3c1a2172047c769d37901f99775c7ffff1e5ee794025dc72738b2869cab06f1c2811841d68b24"
-downloads = ["https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar"]
+requested_version = "3.9.12+26.4-fabric"
+minecraft = "26.4"
+path = "mods/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar"
+file_size = 1127546
+sha1 = "3b4039c9b0616a9d37b8fd3bcc3627566d82a995"
+sha512 = "f2e93bae197fcdc392d6a1f85e72b1d99f95292931cd453c1194e177330f74423f38e19b8440c9dfcf344402517612c7ba462542ddbfe29cb3026a7e1b423675"
+downloads = ["https://cdn.modrinth.com/data/1eAoo2KR/versions/f3Fh91cl/yet_another_config_lib_v3-3.9.12%2B26.4-fabric.jar"]
 
 [file.env]
 client = "required"
@@ -531,112 +535,106 @@ server = "unsupported"
 
 [[file]]
 id = "complementary-unbound"
-requested_version = "r5.9.3"
-path = "shaderpacks/ComplementaryUnbound_r5.9.3.zip"
-file_size = 553400
-sha1 = "2ee08300e1d6f039e63eae8484dddf57b3aaaf67"
-sha512 = "a085d1d8cda67cd17a2b414eeba48bbd809da069f269bab46246235ec8fe714a275013c70d0504527b0987d810deddddba4564332414ab3b3bd7435932ff808c"
-downloads = ["https://cdn.modrinth.com/data/R6NEzAwj/versions/B1kyfoUZ/ComplementaryUnbound_r5.9.3.zip"]
+requested_version = "r5.10.1"
+path = "shaderpacks/ComplementaryUnbound_r5.10.1.zip"
+file_size = 567670
+sha1 = "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5"
+sha512 = "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02"
+downloads = ["https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"]
 
 [file.env]
 client = "required"
 server = "unsupported"
 
 [[curseforge]]
-path = "mods/AmbientSounds_FABRIC_v6.3.6_mc26.3.jar"
-sha1 = "2b2e14a4aad85da51bf11a3bd84bdff06a14260e"
+path = "mods/AmbientSounds_FABRIC_v6.4.1_mc26.4.jar"
+sha1 = "d9d49c18231c4e3e8bca6db741a058fcb223eda6"
 project_id = 254284
-file_id = 8894331
+file_id = 10453848
 
 [[curseforge]]
-path = "mods/Controlling-fabric-26.3-26.3.3.jar"
-sha1 = "232a2b50b30b9922be9074a82e74f7424d885e33"
+path = "mods/Controlling-fabric-26.4.1-26.4.1.jar"
+sha1 = "ea0ff922117ffcdc4fd4fa72892d08cd77ab6cc8"
 project_id = 250398
-file_id = 8925557
+file_id = 10431535
 
 [[curseforge]]
-path = "mods/CreativeCore_FABRIC_v2.14.16_mc26.3.jar"
-sha1 = "80a0fc2ac1269e037b044dc70b416a6e7a625647"
+path = "mods/CreativeCore_FABRIC_v2.14.28_mc26.4.jar"
+sha1 = "2a73c4d534b6d21db1b67a4cf5e591828acfb237"
 project_id = 257814
-file_id = 8894326
+file_id = 10406002
 
 [[curseforge]]
-path = "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar"
-sha1 = "f565bbeb201f2305e81761429d3f1f47e1c3a321"
+path = "mods/ImmediatelyFast-Fabric-1.18.0+26.4.jar"
+sha1 = "36d1c9a9efe160e0df613127f373d9b47af2b72d"
 project_id = 686911
-file_id = 8905047
+file_id = 10145511
 
 [[curseforge]]
-path = "mods/MouseTweaks-fabric-mc26.3-2.31.jar"
-sha1 = "65c0f5588900e7ade476164ec4915bfab52c129a"
+path = "mods/MouseTweaks-fabric-mc26.4-2.32.jar"
+sha1 = "aea277ce9295e7ad93cc6430625113fd2eac0039"
 project_id = 60089
-file_id = 8887995
+file_id = 10160522
 
 [[curseforge]]
-path = "mods/PresenceFootsteps-1.14.0+26.3.jar"
-sha1 = "2747a6c39d42ef4024a26bb43fc17be5f1eb86b5"
+path = "mods/PresenceFootsteps-1.15.0+26.4.jar"
+sha1 = "4671c3d2c065e19656589eb46beb38798116e322"
 project_id = 334259
-file_id = 8890634
+file_id = 10227028
 
 [[curseforge]]
-path = "mods/Searchables-fabric-26.3-1.0.2.jar"
-sha1 = "47372e0b6c78ca12651cac46d2cc0e9cdfa4dd7b"
+path = "mods/Searchables-fabric-26.4.1-1.0.1.jar"
+sha1 = "d0a0782a92f0e568ce84ba3e9d51e29b4563c951"
 project_id = 858542
-file_id = 8900504
+file_id = 10431177
 
 [[curseforge]]
-path = "mods/amber-fabric-11.4.0+26.3.jar"
-sha1 = "59085c9e354c95a1b2cfd53a482aa80b7891db93"
+path = "mods/amber-fabric-11.10.0+26.4.1.jar"
+sha1 = "9afe8ecec32904c927a151bdc8c3f60100671a68"
 project_id = 1139910
-file_id = 8927189
+file_id = 10475596
 
 [[curseforge]]
-path = "mods/appleskin-fabric-mc26.3-3.0.10.jar"
-sha1 = "3d19e40c5f97186857db98e622c01c2cd0030497"
+path = "mods/appleskin-fabric-mc26.4-3.0.10.jar"
+sha1 = "0f3e7702a2300d5e1a62b1d7af318fe6f3c32a06"
 project_id = 248787
-file_id = 8907912
+file_id = 10397099
 
 [[curseforge]]
-path = "mods/bonded-fabric-5.0.0+26.3.jar"
-sha1 = "a34a6aff55855e2d15869ac645234459f8ce65d7"
+path = "mods/bonded-fabric-5.6.0+26.4.1.jar"
+sha1 = "c21bfc479c4fb7b4433dce0b273d490c07114015"
 project_id = 1144849
-file_id = 8906511
+file_id = 10476251
 
 [[curseforge]]
-path = "mods/c2me-fabric-mc26.3-0.4.2-alpha.0.87.jar"
-sha1 = "7e75b4c146cfdcf5fbb5721ed3b17d0d8618f9c4"
+path = "mods/c2me-fabric-mc26.4.1-0.4.2-alpha.0.170.jar"
+sha1 = "c3a6d76b4d62cc8531f98218e647ac55c55ccd1c"
 project_id = 533097
-file_id = 8940906
+file_id = 10387220
 
 [[curseforge]]
-path = "mods/chat_heads-1.2.9-fabric-26.3.jar"
-sha1 = "60d0415cbb9932789ff9ed03d3fcdee250a72d7c"
+path = "mods/chat_heads-1.3.5-fabric-26.4.jar"
+sha1 = "06cc62028202a2ea91ece49473e3f4d47e645991"
 project_id = 407206
-file_id = 8893778
+file_id = 10406710
 
 [[curseforge]]
-path = "mods/cleancut-fabric-26.3-8.1.0+26.3.jar"
-sha1 = "7ef798be8ae3e3c6638ad36e3f363274eca2d8d8"
-project_id = 392805
-file_id = 8888420
-
-[[curseforge]]
-path = "mods/cloth-config-26.3.158.jar"
-sha1 = "41596f189fbea3bb835a8fd62619ee4092ff4882"
+path = "mods/cloth-config-fabric-26.4.173.jar"
+sha1 = "44656f1ca921a2847c18b8e4ae09cd5f6372b4c3"
 project_id = 348521
-file_id = 8884090
+file_id = 10271452
 
 [[curseforge]]
-path = "mods/entityculling-fabric-1.11.2-mc26.3.jar"
-sha1 = "f2196e803fe77cfbb62c4a2acb64803d98b4f61c"
+path = "mods/entityculling-fabric-1.12.3-mc26.4.jar"
+sha1 = "e4125a71ac38e06a85d3bef9e2dc0f18558dbebb"
 project_id = 448233
-file_id = 8942325
+file_id = 10144430
 
 [[curseforge]]
-path = "mods/fabric-api-0.161.0+26.3.jar"
-sha1 = "53f9ee02c3702734d90520aa8c9719bf0e1c8d4f"
+path = "mods/fabric-api-0.170.0+26.4.1.jar"
+sha1 = "85bfba0287b1a4d69f991082adf805b609ffbb44"
 project_id = 306612
-file_id = 8913512
+file_id = 10406712
 
 [[curseforge]]
 path = "mods/ferritecore-9.0.0-fabric.jar"
@@ -645,133 +643,139 @@ project_id = 459857
 file_id = 7806040
 
 [[curseforge]]
-path = "mods/gentlehurtcam-fabric-2.2.0+26.3.jar"
-sha1 = "57700a9e89abf5e2ef2b60b7478666ee40ad7ecd"
+path = "mods/gentlehurtcam-fabric-2.5.0+26.4.1.jar"
+sha1 = "c2ae94e9216bbfe69b4ab69562f84e0dae5d84a7"
 project_id = 1450022
-file_id = 8906521
+file_id = 10477937
 
 [[curseforge]]
-path = "mods/happyghastimprovements-fabric-2.2.0+26.3.jar"
-sha1 = "d30e1645939708cf208bb8f86f2b05bf0012976e"
+path = "mods/happyghastimprovements-fabric-2.5.0+26.4.1.jar"
+sha1 = "d240500f10147fa86ba7d96ee14f8899e5a43917"
 project_id = 1449981
-file_id = 8906525
+file_id = 10477684
 
 [[curseforge]]
-path = "mods/iris-fabric-1.11.6+mc26.3.jar"
-sha1 = "63493cf8c58754bf6b9db297b895aeb17393e4df"
+path = "mods/iris-fabric-1.12.5+mc26.4.1.jar"
+sha1 = "add77f9aecc9426eb8ed566d90115a2b88c672fa"
 project_id = 455508
-file_id = 8888283
+file_id = 10391964
 
 [[curseforge]]
-path = "mods/jei-26.3-fabric-31.4.0.19.jar"
-sha1 = "764657a976cb5a9d7ed8606ee9d2612a47f5971a"
+path = "mods/jei-26.4.1-fabric-32.5.0.18.jar"
+sha1 = "6da521c94356960b30965c69e692f2c0f5f72b44"
 project_id = 238222
-file_id = 8941415
+file_id = 10467780
 
 [[curseforge]]
-path = "mods/kafhud-fabric-6.2.0+26.3.jar"
-sha1 = "8aed1a006e42fbcdd6521a57ec9d8e373aa96e46"
+path = "mods/kafhud-fabric-6.5.0+26.4.1.jar"
+sha1 = "37eae4805214b8648fab99e73f1b439fec6bbe10"
 project_id = 1145891
-file_id = 8906532
+file_id = 10477282
 
 [[curseforge]]
-path = "mods/kafvalentine-fabric-5.3.0+26.3.jar"
-sha1 = "e75c536593aae02d4ac971fc5d473e1b150d3eba"
+path = "mods/kafvalentine-fabric-5.8.0+26.4.1.jar"
+sha1 = "f78a69463ebd7ff04b88ef2bd595ee5f9aadc505"
 project_id = 974853
-file_id = 8906573
+file_id = 10477562
 
 [[curseforge]]
-path = "mods/konfig-fabric-0.8.1+26.3.jar"
-sha1 = "c1a9eca46737e239c85bbbff4890dc64f5295e29"
+path = "mods/konfig-fabric-0.13.0+26.4.1.jar"
+sha1 = "62a07e1386fd571dd46127eb85354d5c5c817c18"
 project_id = 1479633
-file_id = 8927222
+file_id = 10475660
 
 [[curseforge]]
-path = "mods/lambdynamiclights-4.13.0+26.3.jar"
-sha1 = "18c8ab40f03219bfcf809a83db6e3958ed8bb866"
+path = "mods/lambdynamiclights-4.14.1+26.4.jar"
+sha1 = "92a00d7d4c283525d4c872313c30081ade8a5f95"
 project_id = 393442
-file_id = 8890400
+file_id = 10288463
 
 [[curseforge]]
-path = "mods/liteminer-fabric-4.3.1+26.3.jar"
-sha1 = "d95139b6c6e920821e762d32425ace086f37da93"
+path = "mods/liteminer-fabric-4.10.0+26.4.1.jar"
+sha1 = "8c6480d460dba11c5b91b1198f1890b90ed4f008"
 project_id = 1133225
-file_id = 8930296
+file_id = 10475864
 
 [[curseforge]]
-path = "mods/lithium-fabric-0.26.1+mc26.3.jar"
-sha1 = "91e91c955650afaf98e4acebee060a58ac99ade5"
+path = "mods/lithium-fabric-0.27.1+mc26.4.jar"
+sha1 = "990e22075068ae96cbf3c2f4400fd8e1fc893f64"
 project_id = 360438
-file_id = 8895969
+file_id = 10387707
 
 [[curseforge]]
-path = "mods/mochila-fabric-6.2.0+26.3.jar"
-sha1 = "9c688deb75d857f7a47dde787bb7f45dc837393c"
+path = "mods/mezz_config-26.4.1-fabric-0.7.6.jar"
+sha1 = "1f4b22af9b9eb7403b2432ea09d76c9c476aeecd"
+project_id = 1689768
+file_id = 10459389
+
+[[curseforge]]
+path = "mods/mochila-fabric-6.6.0+26.4.1.jar"
+sha1 = "137c77e83ec9d4afe463734c347dd4ad99d6d7d2"
 project_id = 1140343
-file_id = 8906542
+file_id = 10475991
 
 [[curseforge]]
-path = "mods/modmenu-21.0.0-beta.1.jar"
-sha1 = "e75cdab1860f1efd2ac29876512f6d7da9edefdb"
+path = "mods/modmenu-22.0.0-rc.3.jar"
+sha1 = "631068e0ecc6f3f5a012dbb0f05ffcbf47bc7dd6"
 project_id = 308702
-file_id = 8854511
+file_id = 10434483
 
 [[curseforge]]
-path = "mods/mru-1.0.40+26.3-fabric.jar"
-sha1 = "3731f51bdf7cdaeb6d40da5ead6a04a13cbe0a97"
+path = "mods/mru-1.0.47+26.4-fabric.jar"
+sha1 = "88b6267e988dc4d5a1edbd93144c6d75b7bc1de6"
 project_id = 669659
-file_id = 8913418
+file_id = 10467364
 
 [[curseforge]]
-path = "mods/ok_zoomer-19.0.0-beta.2.jar"
-sha1 = "ad77ff239ebee559f46d78f45faf86c4738a47c7"
+path = "mods/ok_zoomer-20.0.0-beta.1.jar"
+sha1 = "ba61b6c3d788f12fe5340ac5bf1574500e92536a"
 project_id = 354047
-file_id = 8899781
+file_id = 10121857
 
 [[curseforge]]
-path = "mods/rrls-5.2.8+mc.26.3.jar"
-sha1 = "2b86b92f9c3ad773f5c7d751cee0512ebaccaf60"
+path = "mods/rrls-5.3.0+mc.26.4.1.jar"
+sha1 = "c3f5384a2f08c569cda4437e21826b70ec21d752"
 project_id = 833233
-file_id = 8903738
+file_id = 10396962
 
 [[curseforge]]
-path = "mods/skinlayers3d-fabric-1.11.3-mc26.3.jar"
-sha1 = "31ee367d5900d20a77c9c610cdd6dc9361c26865"
+path = "mods/skinlayers3d-fabric-1.12.0-mc26.4.jar"
+sha1 = "6a93672a183da3e6832a0901bbd077c09a919a33"
 project_id = 521480
-file_id = 8906462
+file_id = 10172968
 
 [[curseforge]]
-path = "mods/snapshears-fabric-5.2.0+26.3.jar"
-sha1 = "6527481898ed3939662b3fa79c8d266dc3eb538f"
+path = "mods/snapshears-fabric-5.6.0+26.4.1.jar"
+sha1 = "adb620836e3aeb505d3c791d34a163300babf4e9"
 project_id = 1275720
-file_id = 8906553
+file_id = 10477433
 
 [[curseforge]]
-path = "mods/sodium-fabric-0.9.2+mc26.3.jar"
-sha1 = "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
+path = "mods/sodium-fabric-0.9.4+mc26.4.jar"
+sha1 = "db5d21e783f2cf8d8beaaca2e4e41acf39368463"
 project_id = 394468
-file_id = 8888037
+file_id = 10150741
 
 [[curseforge]]
-path = "mods/sound-physics-remastered-fabric-1.5.1+26.3.jar"
-sha1 = "6259b275cda55f802cdb898729e88fd33f437310"
+path = "mods/sound-physics-remastered-fabric-1.5.5+26.4.1.jar"
+sha1 = "aaafa6e89010ebc50c40f76587533dd8dab8f506"
 project_id = 535489
-file_id = 8909383
+file_id = 10404878
 
 [[curseforge]]
-path = "mods/torchtoss-fabric-5.3.0+26.3.jar"
-sha1 = "88533c0b8cf6d33f7adbaa637c48d63216f7c34a"
+path = "mods/torchtoss-fabric-5.7.0+26.4.1.jar"
+sha1 = "edb33783cd952590513794a4c3474c0c62eff43c"
 project_id = 1191803
-file_id = 8906560
+file_id = 10478398
 
 [[curseforge]]
-path = "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar"
-sha1 = "e54d86dd4a78f95cd6ec0309d96fae01e661c00d"
+path = "mods/yet_another_config_lib_v3-3.9.12+26.4-fabric.jar"
+sha1 = "3b4039c9b0616a9d37b8fd3bcc3627566d82a995"
 project_id = 667299
-file_id = 8935498
+file_id = 10154149
 
 [[curseforge]]
-path = "shaderpacks/ComplementaryUnbound_r5.9.3.zip"
-sha1 = "2ee08300e1d6f039e63eae8484dddf57b3aaaf67"
+path = "shaderpacks/ComplementaryUnbound_r5.10.1.zip"
+sha1 = "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5"
 project_id = 385587
-file_id = 8884656
+file_id = 10018768

@@ -49,7 +49,7 @@ run-server: stage
 
 run-pair: stage
     mkdir -p build/teakit
-    ./teakitw pair --no-sync-sdk --config test/teakit/teakit.toml --node 26.3-fabric --modstage-config test/teakit/modstage.toml --modstage-instance forever-world-pair --test-file test/teakit/startup.test.ts --timeout 360 --report build/teakit/startup.json
+    ./teakitw pair --no-sync-sdk --config test/teakit/teakit.toml --node 26.4.1-fabric --modstage-config test/teakit/modstage.toml --modstage-instance forever-world-pair --test-file test/teakit/startup.test.ts --timeout 360 --report build/teakit/startup.json
 
 play: stage
     scripts/play
