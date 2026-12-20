@@ -3,6 +3,9 @@ set -euo pipefail
 
 swatch_bin=${SWATCH_BIN:-swatch}
 "$swatch_bin" stage all
+# C2ME's 26.4.1 alpha can kick a joining player during spawn search on slow machines
+# (RelativityMC/C2ME-fabric#634). The pack ships it; the runtime check runs without it.
+rm -f build/stage/client/mods/c2me-* build/stage/server/mods/c2me-*
 mkdir -p build/teakit
 
 dump_runtime_logs() {
