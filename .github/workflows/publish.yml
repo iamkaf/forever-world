@@ -50,17 +50,23 @@ jobs:
           [[ "$COMMIT" =~ ^[0-9a-f]{40}$ ]] || { echo "commit must be a full SHA" >&2; exit 1; }
           [[ "$SELECTION" =~ ^(github|maven)(,(github|maven))?$ ]] || { echo "selection must name github and/or maven" >&2; exit 1; }
 
-      - name: Check out source
+      # Swatch comes from main, so an older release can be published with the current tool.
+      - name: Check out main
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ inputs.commit }}
-          fetch-depth: 0
           persist-credentials: false
 
       - name: Set up Swatch
         uses: ./.github/actions/setup-swatch
         with:
           github-token: ${{ github.token }}
+
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.commit }}
+          fetch-depth: 0
+          persist-credentials: false
 
       - name: Find the release run of this commit
         id: release
