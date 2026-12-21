@@ -1,9 +1,35 @@
 name: Release
 
-# Kaf Maven only issues publish tokens to runs on main, so releases are dispatched from main.
-# The release tag is the version in pack.toml; Swatch creates it on this commit if it is missing.
+# Builds, tests, signs, and attests the release files of one commit, then hands them to the build
+# host, which uploads them to Modrinth and CurseForge. publish.yml then publishes the same files to
+# Maven and GitHub Releases. Dispatched from main with the identifiers the host expects; the run
+# name carries the build id.
+run-name: Release build ${{ inputs.build-id }}
+
 on:
   workflow_dispatch:
+    inputs:
+      kind:
+        description: release (a pack has no graph build)
+        required: true
+        type: choice
+        options: [release]
+      commit:
+        description: Full commit SHA to build.
+        required: true
+        type: string
+      versions:
+        description: Unused; the pack has one Minecraft version.
+        required: false
+        type: string
+      loaders:
+        description: Unused; the pack has one loader.
+        required: false
+        type: string
+      build-id:
+        description: Build identifier.
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -13,19 +39,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  prepare:
-    name: Test, prepare, sign, and attest
+  release:
+    name: Test, prepare, sign, attest, and hand over
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
       contents: read
       id-token: write
       attestations: write
+    env:
+      KIND: ${{ inputs.kind }}
+      COMMIT: ${{ inputs.commit }}
+      BUILD_ID: ${{ inputs.build-id }}
+      HANDOFF_URL: https://builds.iamkaf.workers.dev
     steps:
+      - name: Validate inputs
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/main"
+          [[ "$KIND" == release ]] || { echo "kind must be release" >&2; exit 1; }
+          [[ "$COMMIT" =~ ^[0-9a-f]{40}$ ]] || { echo "commit must be a full SHA" >&2; exit 1; }
+          [[ "$BUILD_ID" =~ ^[A-Za-z0-9_-]{1,100}$ ]] || { echo "build-id has unexpected characters" >&2; exit 1; }
+
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ inputs.commit }}
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Set up Java 25
         uses: actions/setup-java@03ad4de0992f5dab5e18fcb136590ce7c4a0ac95 # v5.6.0
@@ -45,12 +86,13 @@ jobs:
         run: |
           set -euo pipefail
           test "$GITHUB_REF" = "refs/heads/main"
-          version="$(sed -n 's/^version = "\([^"]*\)"/\1/p' pack.toml | head -n 1)"
-          if git rev-parse -q --verify "refs/tags/$version" >/dev/null; then
-            test "$(git rev-parse "refs/tags/$version^{commit}")" = "$GITHUB_SHA"
+          # Swatch tags a release v<version>; an existing tag must already point at this commit.
+          tag="v$(sed -n 's/^version = "\([^"]*\)"/\1/p' pack.toml | head -n 1)"
+          if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+            test "$(git rev-parse "refs/tags/$tag^{commit}")" = "$COMMIT"
           fi
-          echo "TAG=$version" >> "$GITHUB_ENV"
-          test "$(swatch --version)" = "swatch 0.7.0"
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+          test "$(swatch --version)" = "swatch 0.8.0"
           swatch install
           scripts/check
           test -z "$(git status --porcelain=v1 --untracked-files=all)"
@@ -129,64 +171,88 @@ jobs:
           compression-level: 0
           retention-days: 90
 
-  publish:
-    name: Publish verified release
-    needs: prepare
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    environment: pack-release
-    permissions:
-      contents: write
-      attestations: read
-      id-token: write
-    steps:
-      - name: Check out source
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
-
-      - name: Set up Swatch
-        uses: ./.github/actions/setup-swatch
-        with:
-          github-token: ${{ github.token }}
-
-      - name: Download verified release
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
-        with:
-          name: verified-pack-release
-          path: build/dist
-
-      - name: Get a Maven publish token
+      - name: Hand the release files to the build host
         run: |
           set -euo pipefail
-          oidc="$(curl -sSf -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
-            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=maven.kaf.sh" | jq -er .value)"
-          token="$(curl -sSf -X POST -H "Authorization: Bearer $oidc" \
-            https://maven.iamkaf.workers.dev/token | jq -er .token)"
-          echo "::add-mask::$token"
-          echo "MAVEN_PUBLISH_TOKEN=$token" >> "$GITHUB_ENV"
+          # The host's manifest: the Modrinth .mrpack and the CurseForge zip, each for its
+          # platform alone, with the hashes release.json recorded.
+          python3 - "$COMMIT" > "$RUNNER_TEMP/release-manifest.json" <<'PY'
+          import json, os, sys, tomllib
+          commit = sys.argv[1]
+          pack = tomllib.load(open("pack.toml", "rb"))["pack"]
+          release = json.load(open("build/dist/release.json"))
+          targets = release["targets"]
+          roles = {"client": "modrinth", "curseforge": "curseforge"}
+          files = []
+          for artifact in release["artifacts"]:
+              platform = roles.get(artifact["role"])
+              if platform is None or platform not in artifact["destinations"]:
+                  continue
+              files.append({
+                  "path": os.path.basename(artifact["path"]),
+                  "sha256": artifact["sha256"],
+                  "size": os.path.getsize(artifact["path"]),
+                  "minecraft": pack["minecraft"],
+                  "version": pack["version"],
+                  "displayName": f'{pack["name"]} {pack["version"]}',
+                  "loaders": [pack["loader"]],
+                  "horizontal": False,
+                  "gameVersions": {"modrinth": [pack["minecraft"]], "curseforge": [pack["minecraft"]]},
+                  "java": "",
+                  "environment": "",
+                  "dependencies": {"modrinth": [], "curseforge": []},
+                  "platform": platform,
+                  "modpack": True,
+              })
+          modrinth = (targets.get("modrinth") or {}).get("project")
+          curseforge = (targets.get("curseforge") or {}).get("project")
+          json.dump({
+              "schema": 1,
+              "mod": pack["slug"],
+              "commit": commit,
+              "modrinthId": modrinth,
+              "curseforgeId": None if curseforge is None else str(curseforge),
+              "releaseType": "release",
+              "files": files,
+          }, sys.stdout)
+          PY
+          jq -e --arg commit "$COMMIT" '.commit == $commit and (.files | length) > 0' \
+            "$RUNNER_TEMP/release-manifest.json" > /dev/null
 
-      - name: Reverify and publish
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          GH_TOKEN: ${{ github.token }}
-          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
-          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
-        run: |
-          set -euo pipefail
-          test "$GITHUB_REF" = "refs/heads/main"
-          version="$(sed -n 's/^version = "\([^"]*\)"/\1/p' pack.toml | head -n 1)"
-          if git rev-parse -q --verify "refs/tags/$version" >/dev/null; then
-            test "$(git rev-parse "refs/tags/$version^{commit}")" = "$GITHUB_SHA"
-          fi
-          echo "TAG=$version" >> "$GITHUB_ENV"
-          swatch verify
-          cosign verify-blob \
-            --bundle build/dist/release.json.sigstore.json \
-            --certificate-identity "https://github.com/${GITHUB_REPOSITORY}/.github/workflows/release.yml@${GITHUB_REF}" \
-            --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-            build/dist/release.json
-          for file in build/dist/*; do
-            gh attestation verify "$file" --repo "$GITHUB_REPOSITORY"
-          done
-          swatch publish
+          base="$HANDOFF_URL/v1/builds/$BUILD_ID"
+          # Tokens are short-lived, so each request asks for a fresh one. The host accepts an
+          # identical post twice, so a request that failed in transit is simply sent again.
+          send() {
+            local method="$1" url="$2" type="$3" file="$4" token status attempt
+            for attempt in 1 2 3; do
+              token=$(curl -sS --fail-with-body \
+                -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+                "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=builds.kaf.sh" | jq -r .value) || token=
+              status=000
+              if [ -n "$token" ]; then
+                status=$(curl -sS -o "$RUNNER_TEMP/response" -w '%{http_code}' -X "$method" \
+                  -H "Authorization: Bearer $token" \
+                  -H "Content-Type: $type" \
+                  -H "Content-Length: $(stat -c %s "$file")" \
+                  --data-binary "@$file" "$url") || status=000
+              fi
+              if [[ "$status" =~ ^2 ]]; then
+                return 0
+              fi
+              if [[ "$status" =~ ^(000|408|429|5[0-9][0-9])$ ]] && [ "$attempt" -lt 3 ]; then
+                echo "$method $url answered HTTP $status, trying again" >&2
+                sleep $((attempt * 10))
+                continue
+              fi
+              echo "$method $url failed with HTTP $status" >&2
+              cat "$RUNNER_TEMP/response" >&2 || true
+              exit 1
+            done
+          }
+
+          send POST "$base/manifest" application/json "$RUNNER_TEMP/release-manifest.json"
+          while read -r path; do
+            encoded=$(jq -rn --arg path "$path" '$path | @uri')
+            send PUT "$base/files/$encoded" application/zip "build/dist/$path"
+            echo "Uploaded $path"
+          done < <(jq -r '.files[].path' "$RUNNER_TEMP/release-manifest.json")

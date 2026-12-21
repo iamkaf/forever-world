@@ -83,16 +83,11 @@ CurseForge files are resolved with Packwiz and pinned in `pack.lock.toml`. Conte
 
 `just publish-dry` prepares a publication preview without uploading. Swatch checks the manifest, lockfile, authored files, configured destinations, and prepared artifact hashes.
 
-Run the Release workflow from `main`. It releases the version in `pack.toml`, tags that commit if the tag does not exist yet, and refuses a tag that points anywhere else. It stages the pack and reruns the TeaKit client and dedicated server pair under Xvfb before it prepares any release bytes. It then signs `release.json` through Sigstore, creates GitHub provenance attestations, verifies both kinds of proof, and publishes that verified release to GitHub Releases, Modrinth, CurseForge, and Maven. Pull requests and ordinary pushes never publish.
+Releases go out from the release host, which dispatches both workflows from `main`. The Release workflow builds the commit the host names and refuses a `v<version>` tag that points anywhere else. It stages the pack and reruns the TeaKit client and dedicated server pair under Xvfb before it prepares any release bytes. It then signs `release.json` through Sigstore, creates GitHub provenance attestations, verifies both kinds of proof, and hands the client `.mrpack` and the CurseForge zip to the host, which uploads them to Modrinth and CurseForge. The Publish workflow then downloads that run's verified files, checks the signature and attestations again, and runs `swatch publish --only github,maven`. Pull requests and ordinary pushes never publish.
 
-The Maven upload uses a one-hour token that the run gets from Kaf Maven with its GitHub OIDC identity, which is why releases run from `main`. The `pack-release` environment needs these secrets:
+The Maven upload uses a one-hour token that the run gets from Kaf Maven with its GitHub OIDC identity, which is why releases run from `main`. The workflows use their GitHub token for GitHub Releases and need no other secrets. Swatch prepares once, and every destination gets those same verified bytes.
 
-- `CURSEFORGE_TOKEN` for project `1663962`.
-- `MODRINTH_TOKEN` for project `TRgAveYb`.
-
-The workflow uses its GitHub token for GitHub Releases. Swatch prepares once, verifies the same files again in the publication job, and publishes that verified snapshot without rebuilding it.
-
-CurseForge's author API cannot verify an existing upload before creating one. After an ambiguous network failure, inspect the project before retrying.
+The release host records every platform upload before it sends it, so it never uploads the same file twice. When a CurseForge upload does not answer, the host asks whether the file arrived instead of sending it again.
 
 TeaKit is only for the pair check. It never goes in the pack, and it does not change Fabric Loader 0.20.1.
 
