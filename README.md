@@ -36,11 +36,11 @@ From an empty server directory:
 
 ```bash
 curl -fsSL https://kaf.sh/pastel/install.sh | sh
-./pastel install com.iamkaf.modpacks:forever-world:1.4.0 -repo https://maven.kaf.sh
+./pastel install com.iamkaf.modpacks:forever-world:1.4.0:client -repo https://maven.kaf.sh
 ./pastel run
 ```
 
-Pastel leaves client-only files off the dedicated server. Running the server means you agree to [Minecraft's EULA](https://aka.ms/MinecraftEULA).
+Pastel installs from the client pack and leaves client-only files off the dedicated server. Running the server means you agree to [Minecraft's EULA](https://aka.ms/MinecraftEULA).
 
 ## Building it
 
