@@ -83,11 +83,10 @@ CurseForge files are resolved with Packwiz and pinned in `pack.lock.toml`. Conte
 
 `just publish-dry` prepares a publication preview without uploading. Swatch checks the manifest, lockfile, authored files, configured destinations, and prepared artifact hashes.
 
-Run the Release workflow from `main` with the matching `1.4.0` tag. It stages the pack and reruns the TeaKit client and dedicated server pair under Xvfb before it prepares any release bytes. It then signs `release.json` through Sigstore, creates GitHub provenance attestations, and verifies both kinds of proof. The `publish` input controls whether that verified release goes to GitHub Releases, Modrinth, CurseForge, and Maven. Pull requests and ordinary pushes never publish.
+Run the Release workflow from `main`. It releases the version in `pack.toml`, tags that commit if the tag does not exist yet, and refuses a tag that points anywhere else. It stages the pack and reruns the TeaKit client and dedicated server pair under Xvfb before it prepares any release bytes. It then signs `release.json` through Sigstore, creates GitHub provenance attestations, verifies both kinds of proof, and publishes that verified release to GitHub Releases, Modrinth, CurseForge, and Maven. Pull requests and ordinary pushes never publish.
 
-The `pack-release` environment needs these secrets before publication:
+The Maven upload uses a one-hour token that the run gets from Kaf Maven with its GitHub OIDC identity, which is why releases run from `main`. The `pack-release` environment needs these secrets:
 
-- `MAVEN_PUBLISH_USERNAME` and `MAVEN_PUBLISH_PASSWORD` for numbered releases at `https://z.kaf.sh/releases`.
 - `CURSEFORGE_TOKEN` for project `1663962`.
 - `MODRINTH_TOKEN` for project `TRgAveYb`.
 
